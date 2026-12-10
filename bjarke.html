@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bjärke — Case Study · Kai Dal Bello</title>
+<meta name="claude:search" content="A long-scroll portfolio case study for Bjärke, a safety pendant designed as jewelry, styled like its pitch deck: white space, a large magenta wordmark and small tracked labels. It shows the scenario illustrations, pendant renders, landing page screenshots, ad creatives, research, traffic results, business model and the author's role, ending on a black reserve section with the campus poster.">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: the Bjärke pitch deck, scrolled — calm, editorial, fashion-first
+   IDEA: each section is a deck slide: magenta wordmark left, small label right, one headline, real work below
+   PICTURE: the team's own illustrations, renders, site screenshots and ads, large
+   COLOUR/TYPE: white, ink #111, magenta #d6188a; black only for the reserve finale. Inter Tight.
+   LAYOUT: 1200px column, slide-like bands with hairline rules, images full column width */
+:root{--bg:#fff;--ink:#111;--dim:#8b8b8b;--line:#e8e8e8;--pk:#d6188a;--soft:#fdf1f8}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Inter Tight",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;width:100%;height:auto}
+.w{max-width:1200px;margin:0 auto;padding:0 max(4vw,20px)}
+.s{padding:clamp(64px,9vw,120px) 0;border-top:1px solid var(--line)}
+.bar{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:clamp(40px,6vw,72px)}
+.bar b{color:var(--pk);font-weight:600;font-size:15px;letter-spacing:-.01em}
+.lab{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.k{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-bottom:14px;display:block}
+h2{font-size:clamp(30px,4vw,48px);line-height:1.06;font-weight:500;letter-spacing:-.025em;max-width:20ch;text-wrap:balance}
+h3{font-size:17px;font-weight:600;margin:16px 0 6px}
+p{color:#4a4a4a;max-width:60ch}
+p+p{margin-top:12px}
+.pk{color:var(--pk)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px}
+.three p{font-size:14px}
+.n{font-size:11px;letter-spacing:.16em;color:var(--pk);text-transform:uppercase;margin-top:16px;display:block}
+.big{font-size:clamp(48px,7vw,88px);font-weight:500;letter-spacing:-.04em;line-height:1;color:var(--pk)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px;margin-top:56px}
+.stats p{font-size:14px;margin-top:10px}
+.src{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#b4b4b4;margin-top:40px}
+.frame{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fafafa}
+.frame .dots{height:30px;display:flex;gap:6px;align-items:center;padding:0 12px;border-bottom:1px solid var(--line);background:#f5f5f5}
+.frame .dots i{width:9px;height:9px;border-radius:50%;background:#d9d9d9}
+.frame .dots span{margin-left:12px;font-size:11px;color:var(--dim)}
+.r{border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:760px){.two,.three{grid-template-columns:1fr}.bar .lab{display:none}}
+</style>
+</head>
+<body>
+
+<!-- HERO — like slide 1 -->
+<style>
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:space-between;padding-block:32px 40px}
+.hero .top{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.14em;text-transform:uppercase;line-height:1.7}
+.hero .top div:last-child{text-align:right}
+.hero h1{font-size:clamp(96px,22vw,300px);font-weight:500;letter-spacing:-.055em;line-height:.85;color:var(--pk);margin:48px 0}
+.hero .foot{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;border-top:1px solid var(--line);padding-top:20px;font-size:14px}
+.hero .foot a{color:var(--pk);text-decoration:none}
+@media(max-width:760px){.hero .foot{grid-template-columns:1fr 1fr}}
+</style>
+<header class="w hero">
+  <div class="top"><div><a href="index.html" style="color:var(--ink);text-decoration:none">← Kai Dal Bello</a><br><br>Born out<br>of necessity</div><div>Quietly<br>looks like a necklace.<br>Works like a witness.<br>Speaks up before you have to.</div></div>
+  <h1>Bjärke</h1>
+  <div class="foot">
+    <div><span class="k">Project</span>Female safety, worn as jewelry</div>
+    <div><span class="k">My role</span>Go-to-market, research, pitch</div>
+    <div><span class="k">Team</span>Oliver Pederson, Ansh Sankhala, Zain Sy, Kai Dal Bello</div>
+    <div><span class="k">Live site</span><a href="https://wearbjarke.com">wearbjarke.com ↗</a><br><span style="color:var(--dim)">ACAD 185 · USC · Fall 2026</span></div>
+  </div>
+</header>
+
+<!-- WHY IT MATTERS -->
+<section class="s"><div class="w">
+  <div class="bar"><b>Bjärke</b><span class="lab">The stakes</span></div>
+  <div class="two">
+    <div>
+      <span class="k">Why this matters</span>
+      <h2>She reported it. Without proof, it was her word against his.</h2>
+      <p style="margin-top:24px">In December 2018 in Orange County, a rider said her Lyft driver assaulted her on the way home. She reported it and sued, but prosecutors declined to charge for lack of evidence. There was no recording and no footage.</p>
+      <div class="src">Source — ABC7 (2020)</div>
+    </div>
+    <img class="r" src="img/rideshare.jpg" alt="Illustration of a worried young woman alone in the back seat of a rideshare at night">
+  </div>
+</div></section>
+
+<!-- PROBLEM -->
+<section class="s"><div class="w">
+  <div class="bar"><b>Bjärke</b><span class="lab">The problem</span></div>
+  <h2 style="max-width:24ch">Safety is a tax women pay just to move through the world.</h2>
+  <div class="stats">
+    <div><div class="big">50%</div><p>of women always or often feel unsafe walking alone at night.</p></div>
+    <div><div class="big">3×</div><p>more likely than men to feel unsafe alone in a taxi or rideshare.</p></div>
+    <div><div class="big">81%</div><p>feel unsafe alone in a park or open space after dark.</p></div>
+  </div>
+  <p style="margin-top:40px">Today's answers force a bad trade: carry a weapon, clutch your keys, share your location, or stay on the phone with a friend. Not every woman wants to carry a weapon, keys were never designed to protect, and a phone isn't always in reach.</p>
+  <div class="src">Sources — YouGov · YouGov · UK ONS</div>
+</div></section>
+
+<!-- SOLUTION -->
+<section class="s"><div class="w">
+  <div class="bar"><b>Bjärke</b><span class="lab">The solution</span></div>
+  <div class="two">
+    <div>
+            <h2>Looks like a necklace. Works like a witness.</h2>
+      <p style="margin-top:24px">Bjärke is an AI-powered pendant that lets you worry less and enjoy more: the walk home, the solo Uber, the conversation that starts to feel wrong. Using computer vision and machine learning, it collects evidence when it's needed and keeps your location with people you trust.</p>
+    </div>
+    <img class="r" src="img/pendant-worn.jpg" alt="Prototype gold Bjärke pendant worn on a cord over a burgundy top">
+  </div>
+</div></section>
+
+<!-- UX SCENARIO -->
+<section class="s"><div class="w">
+  <div class="bar"><b>Bjärke</b><span class="lab">UX scenario</span></div>
+  <span class="k">How it works, in the real world</span>
+  <h2 style="max-width:26ch">A night out: the moment it turns, and how Bjärke steps in.</h2>
+  <div class="three">
+    <div><img class="r" src="img/scene-sees.jpg" alt="Illustration from the pendant's point of view of an aggressive man at a bar"><span class="n">1 · Sees</span><p>A man turns aggressive at the bar. The pendant's camera is already recording from her point of view.</p></div>
+    <div><img class="r" src="img/scene-deters.jpg" alt="Illustration of the pendant flashing bright magenta light as the man backs away"><span class="n">2 · Deters</span><p>She pulls down the necklace and a bright light turns on, telling him to back off.</p></div>
+    <div><img class="r" src="img/scene-remembers.jpg" alt="Illustration of the woman at home on the couch replaying the clip on her phone"><span class="n">3 · Remembers</span><p>Home and safe, she replays a timestamped clip that's hers to keep or hand to the police.</p></div>
+  </div>
+</div></section>
+
+<!-- PRODUCT -->
+<section class="s"><div class="w">
+  <div class="bar"><b>Bjärke</b><span class="lab">Product</span></div>
+  <span class="k">How it works</span>
+  <h2>Sees the moment, clips it, keeps the proof.</h2>
+  <div class="three">
+    <div><img class="r" src="img/pendant-sees.jpg" alt="Gold pendant with a small camera lens worn over a black sweater at night"><span class="n">1 · Sees</span><p>The built-in camera reads the scene with on-device computer vision.</p></div>
+    <div><img class="r" src="img/pendant-clips.jpg" alt="Pendant on a woman walking a dark street, a red recording light on"><span class="n">2 · Clips</span><p>Machine learning decides whether the moment should be kept as evidence.</p></div>
+    <div><img class="r" src="img/pendant-keeps.jpg" alt="Pendant on a table beside a phone showing the secure evidence vault app"><span class="n">3 · Keeps</span><p>Footage saves to a secure evidence vault and your emergency contact is alerted, hands-free.</p></div>
+  </div>
+</div></section>
+
+<!-- MY ROLE -->
+<style>
+.role{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(32px,5vw,72px)}
+.role ol{list-style:none;counter-reset:c}
+.role li{counter-increment:c;padding:20px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:44px 1fr}
+.role li::before{content:counter(c,decimal-leading-zero);color:var(--pk);font-size:13px;padding-top:3px}
+.role li b{display:block;font-weight:600;margin-bottom:4px}
+.role li span{color:#4a4a4a;font-size:15px}
+@media(max-width:760px){.role{grid-template-columns:1fr}}
+</style>
+<section class="s" style="background:var(--soft)"><div class="w">
+  <div class="bar"><b>Bjärke</b><span class="lab">My role</span></div>
+  <div class="role">
+    <div>
+      <h2>I owned the go-to-market test: getting real people to the page and proving they cared.</h2>
+      <p style="margin-top:20px">Bjärke was a four-person team project. These were my parts of it.</p>
+    </div>
+    <ol>
+      <li><div><b>Landing-page traffic campaign</b><span>Planned and reported our traffic test: QR posters along the Row and outside sorority houses, plus link sharing, each with its own UTM tag.</span></div></li>
+      <li><div><b>Reserve poster</b><span>Designed the "Safety has never been so chic" campus poster that brought in 60% of our visitors.</span></div></li>
+      <li><div><b>Customer discovery</b><span>Recruited and ran 8 of our 32 interviews with women in the target segment.</span></div></li>
+      <li><div><b>Analysis &amp; recommendation</b><span>Read the analytics dashboard, reported the funnel, and made the case to pursue.</span></div></li>
+      <li><div><b>Final pitch</b><span>Built and presented the launch-strategy deck with the team.</span></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<!-- RESEARCH -->
+<style>
+.qa{margin-top:48px;border-top:1px solid var(--line)}
+.qa div{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:22px 0;border-bottom:1px solid var(--line)}
+.qa q{font-size:clamp(17px,1.8vw,21px);line-height:1.35;color:var(--ink);quotes:"“" "”"}
+.qa small{display:block;font-size:11px;letter-spacing:.14em;color:var(--pk);margin-top:8px;text-transform:uppercase}
+.qa .ask{color:#6b6b6b;font-size:15px}
+.meter{margin-top:6px;height:6px;background:#f1f1f1;border-radius:3px}
+.meter i{display:block;height:100%;background:var(--pk);border-radius:3px}
+.mrow{display:flex;justify-content:space-between;font-size:14px;margin-top:18px}
+@media(max-width:760px){.qa div{grid-template-columns:1fr;gap:8px}}
+</style>
+<section class="s"><div class="w">
+  <div class="bar"><b>Bjärke</b><span class="lab">Qualitative validation</span></div>
+  <span class="k">Mom Test &amp; qualitative validation</span>
+  <h2>What we asked, and what they actually said.</h2>
+  <div class="qa">
+    <div><span class="ask">“When was the last time you felt unsafe on a night out or ride home, and what did you do?”</span><q>Rideshares feel unsafe, and pepper spray is useless when it's buried in my bag.<small>Mia · USC</small></q></div>
+    <div><span class="ask">“What have you used to feel safer or document an incident?”</span><q>An always-on camera would feel paranoid and vulnerable. I'd need to know when it's recording.<small>Mihika · USC</small></q></div>
+    <div><span class="ask">“Tell me about a moment with friends you wish you'd captured.”</span><q>I'd pay $300–500 if it's effortless. Smart glasses are too expensive for what they do.<small>Vihaan · USC</small></q></div>
+  </div>
+  <div class="two" style="margin-top:72px;align-items:start">
+    <div>
+      <span class="k">Across 40 interviews (30 AI-assisted, 10 live)</span>
+      <div class="stats" style="margin-top:8px">
+        <div><div class="big">7.7</div><p>average severity, out of 10</p></div>
+        <div><div class="big">48%</div><p>"very disappointed" without it</p></div>
+      </div>
+    </div>
+    <div>
+      <span class="k">What mattered most</span>
+      <div class="mrow"><span>Instant alert to a trusted contact</span><span>88%</span></div><div class="meter"><i style="width:88%"></i></div>
+      <div class="mrow"><span>Recorded evidence</span><span>75%</span></div><div class="meter"><i style="width:75%"></i></div>
+      <div class="mrow"><span>Looks like jewelry</span><span>52%</span></div><div class="meter"><i style="width:52%"></i></div>
+      <p style="margin-top:24px;font-size:15px">Alerts beat the jewelry look, so we narrowed to students who ride alone or walk home, and tested a new headline: <span class="pk">"Get home knowing someone has your back."</span></p>
+    </div>
+  </div>
+</div></section>
+
+<!-- LANDING PAGE -->
+<section class="s"><div class="w">
+  <div class="bar"><b>Bjärke</b><span class="lab">Landing page walkthrough</span></div>
+    <h2>wearbjarke.com, section by section.</h2>
+  <div class="frame" style="margin-top:48px"><div class="dots"><i></i><i></i><i></i><span>wearbjarke.com</span></div><img src="img/site-a.jpg" alt="wearbjarke.com hero: giant magenta Bjärke wordmark on white with small value lines"></div>
+  <div class="three" style="margin-top:24px">
+    <div><span class="n" style="margin-top:0">01 · Hero</span><p>A big wordmark and three value lines. Editorial and design-first, like a fashion brand, not a safety gadget.</p></div>
+    <div><span class="n" style="margin-top:0">02 · Product carousel</span><p>Auto-rotating shots of the pendant worn as everyday jewelry, in different finishes.</p></div>
+    <div><span class="n" style="margin-top:0">03 · Reserve</span><p>Name, email and phone, with a $1 fully refundable deposit for first access and launch pricing.</p></div>
+  </div>
+  <div class="two" style="margin-top:48px;align-items:stretch">
+    <div class="frame"><div class="dots"><i></i><i></i><i></i><span>Product carousel</span></div><img src="img/site-b.jpg" alt="Carousel photo of a woman wearing a gold star pendant with a white tank top"></div>
+    <div class="frame" style="display:flex;flex-direction:column"><div class="dots"><i></i><i></i><i></i><span>Reserve</span></div><div style="flex:1;display:flex;align-items:center;background:#fff"><img src="img/site-c.jpg" alt="Reserve section: 'Safety has never been so chic' with name, email and phone fields and a Reserve My Launch Invite button"></div></div>
+  </div>
+</div></section>
+
+<!-- ADS -->
+<style>
+.ads{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:28px;margin-top:48px;align-items:start}
+.ads img{border:1px solid var(--line);border-radius:6px}
+.aud li{list-style:none;padding:10px 0;border-top:1px solid var(--line);font-size:15px;color:#4a4a4a}
+@media(max-width:860px){.ads{grid-template-columns:1fr 1fr}.ads>div:last-child{grid-column:1/-1}}
+@media(max-width:520px){.ads{grid-template-columns:1fr}}
+</style>
+<section class="s"><div class="w">
+  <div class="bar"><b>Bjärke</b><span class="lab">Ad creative &amp; audience</span></div>
+    <h2>What we tested, and who sees it.</h2>
+  <div class="ads">
+    <div><img src="img/ad-lifestyle.jpg" alt="Ad: silver pendant on a tan cord, headline 'Safety you'll actually wear', Reserve yours button"><span class="n">Creative A · Lifestyle</span><p style="font-size:14px">Leads with identity and feeling.</p></div>
+    <div><img src="img/ad-product.jpg" alt="Ad: pendant worn on a woman's neck, headline 'Looks like a necklace. Works like a witness.', Reserve for $1 button"><span class="n">Creative B · Product</span><p style="font-size:14px">Clean proof, led by the offer.</p></div>
+    <div>
+      <span class="k" style="color:var(--pk)">Core audiences</span>
+      <ul class="aud"><li>College women 18–24 (Greek life, night-out crowd)</li><li>Parents buying for a daughter heading to college</li><li>Rideshare riders, late-shift workers, runners</li><li>Women meeting first dates from apps</li></ul>
+      <span class="k" style="color:var(--pk);margin-top:28px">Interest targeting</span>
+      <p style="font-size:15px">Uber · Lyft · Life360 · Noonlight · self-defense content · campus life</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- RESULTS -->
+<section class="s"><div class="w">
+  <div class="bar"><b>Bjärke</b><span class="lab">Traffic results</span></div>
+  <span class="k">Nov 25 – Dec 1, 2026 · no ad spend</span>
+  <h2>Goal: 100 visitors. We got 130, and 30% signed up.</h2>
+  <div class="stats">
+    <div><div class="big">130</div><p>unique visitors (goal: 100), 244 page views</p></div>
+    <div><div class="big">39</div><p>emails collected</p></div>
+    <div><div class="big">30%</div><p>sign-up rate, against a class target of 11–20%</p></div>
+    <div><div class="big">59%</div><p>of people who opened the form finished it</p></div>
+  </div>
+  <div class="two" style="margin-top:64px;align-items:start">
+    <div>
+      <span class="k">Visitors by channel</span>
+      <div class="mrow"><span>QR code (posters + friends)</span><span>78</span></div><div class="meter"><i style="width:60%"></i></div>
+      <div class="mrow"><span>Shared link</span><span>52</span></div><div class="meter"><i style="width:40%"></i></div>
+      <p style="margin-top:20px;font-size:14px">96 of 130 visitors were on phones, which fits a QR-first campaign.</p>
+    </div>
+    <div>
+      <span class="k">My recommendation</span>
+      <p><b style="color:var(--ink)">Pursue, then prove it with strangers.</b> Many visitors were friends of friends, so 30% is likely higher than cold traffic would give. Next steps: the $1 refundable deposit to test willingness to pay, and the Meta ads to see if sign-ups hold above 11%.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- MARKET + COMPETITION -->
+<style>
+table{width:100%;border-collapse:collapse;margin-top:48px;font-size:14px}
+th{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:500;text-align:left;padding:10px 12px;border-bottom:1px solid var(--ink)}
+td{padding:16px 12px;border-bottom:1px solid var(--line);color:#4a4a4a;vertical-align:top}
+td:first-child{color:var(--ink);font-weight:600;white-space:nowrap}
+td:nth-child(2){white-space:nowrap}
+tr.us td{background:var(--soft);color:var(--pk)}
+@media(max-width:600px){thead{display:none}tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}td{border:0;padding:3px 12px}}
+</style>
+<section class="s"><div class="w">
+  <div class="bar"><b>Bjärke</b><span class="lab">Market &amp; business model</span></div>
+  <h2>Hardware margin up front. Recurring revenue for life.</h2>
+  <div class="stats">
+    <div><div class="big">$92.7B</div><p>smart personal-safety device market by 2033, up from $48.4B in 2025</p></div>
+    <div><div class="big">$125</div><p>one-time pendant, plus Bjärke+ at $9.99/mo for monitoring, cellular and the evidence vault</p></div>
+    <div><div class="big">$200K</div><p>crowdfunding ask to ship 1,000 pendants by early 2028</p></div>
+  </div>
+  <div class="src">Source — Grand View Research</div>
+  <h2 style="margin-top:96px">Plenty of safety jewelry, one gap none of them close.</h2>
+  <table>
+    <thead><tr><th>Product</th><th>Price</th><th>Where they fall short</th></tr></thead>
+    <tr><td>invisaWear</td><td>$50 + $15/mo</td><td>Only works with your phone in range; core alerts sit behind a monthly plan.</td></tr>
+    <tr><td>She's Birdie</td><td>$35</td><td>A loud keychain alarm. Not worn, not discreet, and leaves no evidence.</td></tr>
+    <tr><td>Flare</td><td>$129 + $3/mo</td><td>iPhone-only, and "just jewelry" without the paid membership.</td></tr>
+    <tr><td>Cerret</td><td>~$300</td><td>Beautiful but costly, audio-only, and still needs your phone.</td></tr>
+    <tr class="us"><td>Bjärke</td><td>$125</td><td>The only discreet pendant with its own camera evidence that works when your phone can't, and no paywall to get help.</td></tr>
+  </table>
+</div></section>
+
+<!-- REFLECTION -->
+<section class="s"><div class="w">
+  <div class="bar"><b>Bjärke</b><span class="lab">Reflection</span></div>
+  <div class="two" style="align-items:start">
+    <h2>Let the data push back on the pitch.</h2>
+    <div>
+      <p>We started out sure the jewelry look was the hook. Interviews showed people cared more about someone knowing right away that something was wrong.</p>
+      <p>Putting real people on a real page, and tagging every channel, taught me more in one week than a month of guessing. It also taught me to be honest about my own results: a 30% sign-up rate from friends isn't the same as a market.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- RESERVE FINALE — like the black slide -->
+<style>
+.fin{background:#070707;color:#fff;padding:clamp(64px,9vw,120px) 0}
+.fin .bar b{color:var(--pk)}.fin .lab{color:#777}
+.fin h1{font-size:clamp(80px,16vw,220px);font-weight:500;letter-spacing:-.055em;line-height:.85;color:var(--pk)}
+.fin p{color:#ddd;font-size:clamp(18px,2vw,24px);max-width:none;margin-top:28px}
+.fin .two{grid-template-columns:1.3fr .7fr}
+.fin img{border-radius:8px;border:1px solid #222}
+.fin a{color:var(--pk);text-decoration:none}
+.fin small{display:block;margin-top:40px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#777}
+@media(max-width:760px){.fin .two{grid-template-columns:1fr}}
+</style>
+<section class="fin"><div class="w">
+  <div class="bar"><b>Bjärke</b><span class="lab">Reserve</span></div>
+  <div class="two">
+    <div>
+      <span class="k" style="color:#777">Bjärke — for the chic &amp; cautious</span>
+      <h1>Bjärke</h1>
+      <p>Safety has never been so chic.<br><span class="pk">Reserve your launch invite.</span></p>
+      <p style="font-size:16px;color:#999;margin-top:20px">The campus poster I designed for the traffic test, with its QR code to <a href="https://wearbjarke.com">wearbjarke.com</a>.</p>
+      <small>Team project · ACAD 185 · USC · Oliver Pederson, Ansh Sankhala, Zain Sy, Kai Dal Bello</small>
+    </div>
+    <img src="img/poster.png" alt="Bjärke reserve poster: magenta wordmark on black, 'Safety has never been so chic', QR code to reserve">
+  </div>
+</div></section>
+
+</body>
+</html>
